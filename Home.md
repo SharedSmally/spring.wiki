@@ -3,10 +3,10 @@
 * <a href="https://docs.gradle.org/current/userguide/userguide.html">User Guide</a>
 
 ## Setup
-0. Require **JDK** via _JAVA_HOME_ environment variable
-1. <a href="http://gradle.org/">Download</a> & Install (no need groovy)
-2. Add _GRADLE_HOME_/bin to _PATH_ environment variable
-3. Run **gradle** [with options via **_GRADLE_OPTS_** and/or **_JAVA_OPTS**_]
+1. Require **JDK/JRE** via _JAVA_HOME_ environment variable
+2. <a href="http://gradle.org/">Download</a> & Install (no need groovy)
+3. Add _GRADLE_HOME_/bin to _PATH_ environment variable
+4. Run **gradle** [with options via **_GRADLE_OPTS_** and/or **_JAVA_OPTS**_]
 
 ## Task
 
